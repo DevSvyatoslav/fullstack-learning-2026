@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devsvyatoslav.github.io/fullstack-learning-2026/sitemap.xml
