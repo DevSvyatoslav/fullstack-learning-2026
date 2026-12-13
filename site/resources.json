@@ -169,5 +169,59 @@
     "label": "Машинное обучение",
     "level": "Начальный",
     "url": "https://developers.google.com/machine-learning/crash-course"
+  },
+  {
+    "id": "openai-agents-sdk",
+    "title": "OpenAI Agents SDK",
+    "description": "Python SDK для агентов с инструментами, передачей управления и трассировкой запусков.",
+    "category": "agents",
+    "label": "Agent SDK",
+    "level": "После основ Python",
+    "url": "https://openai.github.io/openai-agents-python/"
+  },
+  {
+    "id": "langgraph",
+    "title": "LangGraph",
+    "description": "Создавай управляемые и сохраняющие состояние агентные процессы в виде графов.",
+    "category": "agents",
+    "label": "Agent framework",
+    "level": "Средний",
+    "url": "https://docs.langchain.com/oss/python/langgraph/overview"
+  },
+  {
+    "id": "crewai",
+    "title": "CrewAI",
+    "description": "Фреймворк для команд агентов с ролями и совместными задачами.",
+    "category": "agents",
+    "label": "Multi-agent framework",
+    "level": "Средний",
+    "url": "https://docs.crewai.com/en/introduction"
+  },
+  {
+    "id": "google-adk",
+    "title": "Google Agent Development Kit",
+    "description": "Инструментарий Google для разработки, тестирования и запуска AI-агентов.",
+    "category": "agents",
+    "label": "Agent framework",
+    "level": "Средний",
+    "url": "https://google.github.io/adk-docs/"
+  },
+  {
+    "id": "llamaindex-agents",
+    "title": "LlamaIndex Agents",
+    "description": "Агенты, работающие с инструментами и данными через экосистему LlamaIndex.",
+    "category": "agents",
+    "label": "Data / RAG agents",
+    "level": "Средний",
+    "url": "https://docs.llamaindex.ai/en/stable/use_cases/agents/"
+  },
+  {
+    "id": "mcp",
+    "title": "Model Context Protocol",
+    "description": "Открытый протокол для подключения AI-приложений к инструментам и источникам данных; это стандарт, не агентный фреймворк.",
+    "category": "agents",
+    "label": "Протокол и инструменты",
+    "level": "Основы AI-интеграций",
+    "url": "https://modelcontextprotocol.io/introduction"
   }
 ]
