@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Понятный маршрут изучения full-stack разработки: основы веба, Python, FastAPI, базы данных, тесты и первые шаги в AI.">
+  <title>Full Stack Learning Hub — учусь и создаю</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Full Stack Learning Hub — главная">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <span>learning<span class="brand-muted">.hub</span></span>
+    </a>
+    <nav class="header-links" aria-label="Основная навигация">
+      <a href="#path">Маршрут</a>
+      <a href="#library">Библиотека</a>
+      <a href="#about">О проекте</a>
+    </nav>
+    <a class="github-link" href="https://github.com/DevSvyatoslav/fullstack-learning-2026" target="_blank" rel="noreferrer">
+      GitHub <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> МОЙ ПУТЬ В РАЗРАБОТКУ</p>
+        <h1>От первой строки<br>к <span class="gradient-text">своим проектам.</span></h1>
+        <p class="hero-description">
+          Собрал понятный маршрут и проверенные материалы по вебу, Python и AI.
+          Без гонки за фреймворками — сначала основы, потом практика.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#path">Смотреть маршрут <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#library">Открыть ресурсы <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-note">Подборка для самостоятельного обучения · бесплатные ресурсы</p>
+      </div>
+      <div class="hero-card" aria-label="Прогресс обучения">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="terminal">
+          <div class="terminal-top"><span></span><span></span><span></span><small>learning_path.py</small></div>
+          <div class="terminal-code">
+            <p><span class="code-purple">journey</span> = {</p>
+            <p class="code-indent"><span class="code-blue">"learn"</span>: <span class="code-green">"the basics"</span>,</p>
+            <p class="code-indent"><span class="code-blue">"build"</span>: <span class="code-green">"real projects"</span>,</p>
+            <p class="code-indent"><span class="code-blue">"repeat"</span>: <span class="code-orange">True</span></p>
+            <p>}</p>
+            <p class="code-output"><span aria-hidden="true">✦</span> progress beats perfection</p>
+          </div>
+        </div>
+        <div class="floating-tag"><span>✦</span> Учусь на практике</div>
+      </div>
+    </section>
+
+    <section class="path-section section-wrap" id="path">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">НЕ НУЖНО УЧИТЬ ВСЁ СРАЗУ</p>
+          <h2>Маршрут обучения</h2>
+        </div>
+        <p>Иди по шагам и закрепляй каждую тему<br>небольшим проектом.</p>
+      </div>
+      <div class="path-grid">
+        <article class="path-card">
+          <span class="step-number">01</span>
+          <div class="path-icon icon-violet">⌘</div>
+          <h3>Основы веба</h3>
+          <p>HTML, CSS, JavaScript, Git и понимание того, как работает интернет.</p>
+          <a href="#library" data-jump-filter="basics">Начать с основ <span>→</span></a>
+        </article>
+        <article class="path-card">
+          <span class="step-number">02</span>
+          <div class="path-icon icon-blue">Py</div>
+          <h3>Python и backend</h3>
+          <p>Язык Python, HTTP API, FastAPI и работа с базами данных.</p>
+          <a href="#library" data-jump-filter="backend">Изучать backend <span>→</span></a>
+        </article>
+        <article class="path-card">
+          <span class="step-number">03</span>
+          <div class="path-icon icon-green">✓</div>
+          <h3>Качество и запуск</h3>
+          <p>Тесты, безопасность, Docker и публикация приложения.</p>
+          <a href="#library" data-jump-filter="quality">Перейти к практике <span>→</span></a>
+        </article>
+        <article class="path-card">
+          <span class="step-number">04</span>
+          <div class="path-icon icon-orange">✳</div>
+          <h3>AI — после базы</h3>
+          <p>Основы машинного обучения и понимание того, как устроены языковые модели.</p>
+          <a href="#library" data-jump-filter="ai">Исследовать AI <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="section-wrap">
+        <div class="section-heading library-heading">
+          <div>
+            <p class="eyebrow">КУРСЫ, ДОКУМЕНТАЦИЯ И ПРАКТИКА</p>
+            <h2>Библиотека ресурсов</h2>
+          </div>
+          <p><strong id="resource-count">Загружаем…</strong><br>отобранных материалов</p>
+        </div>
+
+        <div class="library-tools">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Поиск по ресурсам</span>
+            <input id="search" type="search" placeholder="Например, FastAPI или Git…" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="filter-list" role="group" aria-label="Фильтр по теме">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Все темы</button>
+            <button class="filter-button" type="button" data-filter="basics" aria-pressed="false">Основы</button>
+            <button class="filter-button" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+            <button class="filter-button" type="button" data-filter="backend" aria-pressed="false">Python / Backend</button>
+            <button class="filter-button" type="button" data-filter="data" aria-pressed="false">Базы данных</button>
+            <button class="filter-button" type="button" data-filter="quality" aria-pressed="false">Тесты и запуск</button>
+            <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI</button>
+          </div>
+        </div>
+
+        <div class="progress-row">
+          <div>
+            <span class="progress-title">Мой прогресс</span>
+            <span class="progress-count" id="progress-count">0 из 0 отмечено</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Прогресс изучения ресурсов" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <span id="progress-fill"></span>
+          </div>
+        </div>
+
+        <p class="status-message" id="status-message" role="status">Загружаю материалы…</p>
+        <div class="resource-grid" id="resource-grid"></div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-copy">
+        <p class="eyebrow">НЕ БОЛЬШЕ ССЫЛОК — БОЛЬШЕ ПРАКТИКИ</p>
+        <h2>Учись. Пробуй.<br><span class="gradient-text">Собирай своё.</span></h2>
+        <p>Эта подборка — личная карта обучения, а не рейтинг технологий. Выбирай одну тему, делай небольшую вещь своими руками и возвращайся к следующему шагу.</p>
+        <a class="text-link" href="https://github.com/DevSvyatoslav" target="_blank" rel="noreferrer">Мои проекты на GitHub <span>↗</span></a>
+      </div>
+      <aside class="profile-card">
+        <div class="profile-avatars" aria-hidden="true"><span>D</span><span>S</span></div>
+        <p class="profile-label">ОДИН РАЗРАБОТЧИК · ДВА АККАУНТА</p>
+        <h3>Все проекты и вклад</h3>
+        <p>Основной профиль и более ранний аккаунт связаны здесь. GitHub не переносит автоматически историю действий между аккаунтами.</p>
+        <div class="profile-links">
+          <a href="https://github.com/DevSvyatoslav" target="_blank" rel="noreferrer">@DevSvyatoslav <span>↗</span></a>
+          <a href="https://github.com/Svyatoslav-33" target="_blank" rel="noreferrer">@Svyatoslav-33 <span>↗</span></a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <span>learning<span class="brand-muted">.hub</span></span>
+    </a>
+    <p>Сделано с любопытством и желанием учиться.</p>
+    <a href="https://github.com/DevSvyatoslav/fullstack-learning-2026" target="_blank" rel="noreferrer">Исходный код <span>↗</span></a>
+  </footer>
+</body>
+</html>

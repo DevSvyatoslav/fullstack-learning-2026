@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mdn-web",
+    "title": "Изучение веб-разработки — MDN",
+    "description": "Пошаговые материалы про основы веба, HTML, CSS и JavaScript от Mozilla.",
+    "category": "basics",
+    "label": "Основы веба",
+    "level": "Начальный",
+    "url": "https://developer.mozilla.org/ru/docs/Learn_web_development"
+  },
+  {
+    "id": "mdn-http",
+    "title": "Как работает HTTP",
+    "description": "Пойми, как браузер и сервер обмениваются запросами и ответами.",
+    "category": "basics",
+    "label": "Основы веба",
+    "level": "Начальный",
+    "url": "https://developer.mozilla.org/ru/docs/Web/HTTP/Overview"
+  },
+  {
+    "id": "git-book",
+    "title": "Pro Git — книга на русском",
+    "description": "Практическое введение в Git: коммиты, ветки, удалённые репозитории и совместная работа.",
+    "category": "basics",
+    "label": "Инструменты",
+    "level": "Начальный",
+    "url": "https://git-scm.com/book/ru/v2"
+  },
+  {
+    "id": "javascript-info",
+    "title": "Современный учебник JavaScript",
+    "description": "Подробный бесплатный учебник: от основ языка до асинхронного кода и браузера.",
+    "category": "frontend",
+    "label": "JavaScript",
+    "level": "Начальный → средний",
+    "url": "https://learn.javascript.ru/"
+  },
+  {
+    "id": "mdn-css",
+    "title": "CSS: первые шаги",
+    "description": "Изучи селекторы, каскад, box model, цвета и базовую вёрстку.",
+    "category": "frontend",
+    "label": "HTML и CSS",
+    "level": "Начальный",
+    "url": "https://developer.mozilla.org/ru/docs/Learn_web_development/Core/Styling_basics"
+  },
+  {
+    "id": "typescript-handbook",
+    "title": "TypeScript Handbook",
+    "description": "Официальное руководство по типам и основам TypeScript. Лучше начинать после JavaScript.",
+    "category": "frontend",
+    "label": "TypeScript",
+    "level": "После JavaScript",
+    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+  },
+  {
+    "id": "react-learn",
+    "title": "React: изучение с нуля",
+    "description": "Интерактивное официальное руководство по компонентам, состоянию и событиям.",
+    "category": "frontend",
+    "label": "React",
+    "level": "После JavaScript",
+    "url": "https://react.dev/learn"
+  },
+  {
+    "id": "python-tutorial",
+    "title": "Учебник Python",
+    "description": "Официальный туториал: типы данных, условия, циклы, функции, модули и ошибки.",
+    "category": "backend",
+    "label": "Python",
+    "level": "Начальный",
+    "url": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "id": "fastapi-tutorial",
+    "title": "Руководство FastAPI",
+    "description": "Создай API, разберись с маршрутами, валидацией данных, зависимостями и авторизацией.",
+    "category": "backend",
+    "label": "Python / API",
+    "level": "После основ Python",
+    "url": "https://fastapi.tiangolo.com/ru/tutorial/"
+  },
+  {
+    "id": "sqlalchemy-tutorial",
+    "title": "SQLAlchemy 2.0 — ORM tutorial",
+    "description": "Официальное руководство по моделям, запросам и работе с SQLAlchemy 2.",
+    "category": "backend",
+    "label": "Python / БД",
+    "level": "Средний",
+    "url": "https://docs.sqlalchemy.org/en/20/tutorial/"
+  },
+  {
+    "id": "sqlbolt",
+    "title": "SQLBolt",
+    "description": "Короткие интерактивные упражнения: учись писать SQL-запросы прямо в браузере.",
+    "category": "data",
+    "label": "SQL",
+    "level": "Начальный",
+    "url": "https://sqlbolt.com/"
+  },
+  {
+    "id": "postgres-tutorial",
+    "title": "PostgreSQL: практическое введение",
+    "description": "Официальный туториал по созданию таблиц, запросам, соединениям и агрегатам.",
+    "category": "data",
+    "label": "PostgreSQL",
+    "level": "Начальный",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+  },
+  {
+    "id": "pytest",
+    "title": "Первые шаги с pytest",
+    "description": "Узнай, как писать тесты, проверять ожидаемый результат и запускать набор тестов.",
+    "category": "quality",
+    "label": "Тестирование",
+    "level": "Начальный",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html"
+  },
+  {
+    "id": "playwright",
+    "title": "Playwright: начало работы",
+    "description": "Автоматизируй проверки сайта в настоящих браузерах Chromium, Firefox и WebKit.",
+    "category": "quality",
+    "label": "Тестирование",
+    "level": "Средний",
+    "url": "https://playwright.dev/docs/intro"
+  },
+  {
+    "id": "owasp-top10",
+    "title": "OWASP Top 10",
+    "description": "Познакомься с распространёнными рисками безопасности веб-приложений.",
+    "category": "quality",
+    "label": "Безопасность",
+    "level": "Начальный",
+    "url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "docker-start",
+    "title": "Docker: начало работы",
+    "description": "Запусти контейнер, собери образ и разберись, зачем Docker нужен разработчику.",
+    "category": "quality",
+    "label": "Инструменты",
+    "level": "Начальный",
+    "url": "https://docs.docker.com/get-started/"
+  },
+  {
+    "id": "github-actions",
+    "title": "GitHub Actions",
+    "description": "Настрой автоматические проверки проекта при отправке изменений на GitHub.",
+    "category": "quality",
+    "label": "CI / CD",
+    "level": "Начальный",
+    "url": "https://docs.github.com/en/actions"
+  },
+  {
+    "id": "hf-course",
+    "title": "Hugging Face: курс по языковым моделям",
+    "description": "Бесплатный курс о трансформерах и инструментах экосистемы Hugging Face.",
+    "category": "ai",
+    "label": "Искусственный интеллект",
+    "level": "После основ Python",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+  },
+  {
+    "id": "google-mlcc",
+    "title": "Google: Machine Learning Crash Course",
+    "description": "Практическое введение в машинное обучение с интерактивными упражнениями.",
+    "category": "ai",
+    "label": "Машинное обучение",
+    "level": "Начальный",
+    "url": "https://developers.google.com/machine-learning/crash-course"
+  }
+]
