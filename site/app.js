@@ -1,12 +1,3 @@
-const categoryNames = {
-    basics: 'Основы',
-    frontend: 'Frontend',
-    backend: 'Python / Backend',
-    data: 'Базы данных',
-    quality: 'Тесты и запуск',
-    ai: 'AI',
-};
-
 const resourceGrid = document.getElementById('resource-grid');
 const searchInput = document.getElementById('search');
 const statusMessage = document.getElementById('status-message');

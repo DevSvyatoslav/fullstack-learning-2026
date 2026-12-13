@@ -39,4 +39,15 @@
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) — бесплатный курс о трансформерах и языковых моделях.
 - [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) — основы машинного обучения с упражнениями.
 
+## Фреймворки и протоколы для AI-агентов
+
+Начинай с одного SDK и простых задач с инструментами. Не обязательно запускать несколько агентов: сначала проверь, что обычная функция или workflow не решает задачу проще.
+
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) — Python SDK: инструменты, handoffs и трассировка.
+- [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — управляемые, stateful процессы и графы агентов.
+- [CrewAI](https://docs.crewai.com/en/introduction) — агенты с ролями и командами.
+- [Google Agent Development Kit](https://google.github.io/adk-docs/) — разработка и тестирование агентов.
+- [LlamaIndex Agents](https://docs.llamaindex.ai/en/stable/use_cases/agents/) — агенты для работы с инструментами и данными.
+- [Model Context Protocol](https://modelcontextprotocol.io/introduction) — протокол интеграции с инструментами и данными, а не самостоятельный фреймворк.
+
 > Перед углублением в AI полезно освоить Python, основы математики и работу с данными. Ни один материал сам по себе не заменит практику и проверку результатов.
