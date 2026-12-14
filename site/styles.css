@@ -164,6 +164,19 @@ h2 { margin-bottom: 0; font-size: clamp(28px, 3vw, 37px); font-weight: 800; lett
 .path-card a { color: #6856cb; font-size: 11px; font-weight: 700; text-decoration: none; }
 .path-card a span { padding-left: 4px; }
 
+.projects-section { padding-top: 20px; padding-bottom: 65px; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.project-card { display: flex; min-height: 180px; flex-direction: column; padding: 21px; border: 1px solid var(--line); border-radius: 15px; background: #fff; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.project-card:hover { transform: translateY(-3px); border-color: #dcd7fa; box-shadow: var(--shadow); }
+.project-card h3 { margin-bottom: 9px; font-size: 16px; letter-spacing: -.03em; }
+.project-card h3 a { color: #30384d; text-decoration: none; }
+.project-card h3 a:hover, .project-link:hover, .projects-profile a:hover { color: #6e55d3; text-decoration: underline; }
+.project-card p { flex: 1; margin-bottom: 17px; color: #7b8498; font-size: 12px; line-height: 1.7; }
+.project-link { color: #6856cb; font-size: 11px; font-weight: 700; text-decoration: none; }
+.project-link span { padding-left: 4px; }
+.projects-profile { margin: 20px 0 0; color: #778195; font-size: 12px; }
+.projects-profile a { color: #6856cb; font-weight: 700; text-decoration: none; }
+
 .library-section { padding: 70px 0 80px; background: var(--wash); }
 .library-heading { margin-bottom: 25px; }
 .library-heading > p strong { color: #303b52; font-size: 13px; }
@@ -229,6 +242,7 @@ h2 { margin-bottom: 0; font-size: clamp(28px, 3vw, 37px); font-weight: 800; lett
   .hero { gap: 20px; min-height: 480px; }
   .hero-card { min-height: 290px; }
   .path-grid { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
   .resource-grid { grid-template-columns: repeat(2, 1fr); }
   .about-section { gap: 38px; }
 }
@@ -250,6 +264,9 @@ h2 { margin-bottom: 0; font-size: clamp(28px, 3vw, 37px); font-weight: 800; lett
   .path-grid { gap: 10px; }
   .path-card { min-height: 220px; padding: 17px 14px; }
   .path-card p { min-height: 70px; }
+  .projects-section { padding-top: 5px; padding-bottom: 44px; }
+  .projects-grid { grid-template-columns: 1fr; gap: 10px; }
+  .project-card { min-height: 160px; }
   .library-section { padding: 52px 0; }
   .library-heading { flex-direction: row; align-items: end; }
   .library-heading > p { text-align: right; }
